@@ -1,0 +1,4 @@
+interface:
+  display_name: "SE Paper Review"
+  short_description: "Review SE papers for top-tier conferences"
+  default_prompt: "Use $se-paper-review to produce a rigorous top-tier software engineering conference review."
